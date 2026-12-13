@@ -8,24 +8,6 @@
 <!-- INTERACTIVE SOCIAL & LIVE METRICS DOCK -->
 <div align="center">
   <p align="center">
-    <a href="https://nouman-sajid-portfolio.vercel.app/">
-      <img src="https://img.shields.io/badge/3D_Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=38BDF8&labelColor=0D1117" alt="3D Portfolio" />
-    </a>
-    <a href="https://think-space.dev">
-      <img src="https://img.shields.io/badge/ThinkSpace.dev-161B22?style=for-the-badge&logo=sparkles&logoColor=818CF8&labelColor=0D1117" alt="ThinkSpace.dev" />
-    </a>
-    <a href="https://linkedin.com/in/nouman-sajid-7199803a5">
-      <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0D1117" alt="LinkedIn" />
-    </a>
-    <a href="mailto:noumansajid623@gmail.com">
-      <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0&labelColor=0D1117" alt="Email" />
-    </a>
-    <a href="https://github.com/nouman-io">
-      <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="GitHub" />
-    </a>
-  </p>
-
-  <p align="center">
     <img src="https://komarev.com/ghpvc/?username=nouman-io&label=PROFILE+VIEWS&color=161B22&style=flat-square" alt="Profile Views" />
     <img src="https://img.shields.io/github/followers/nouman-io?label=FOLLOWERS&style=flat-square&color=38BDF8&labelColor=161B22&logo=github&logoColor=E2E8F0" alt="GitHub Followers" />
     <img src="https://img.shields.io/github/stars/nouman-io?affiliations=OWNER&label=TOTAL+STARS&style=flat-square&color=818CF8&labelColor=161B22&logo=github&logoColor=E2E8F0" alt="GitHub Stars" />
