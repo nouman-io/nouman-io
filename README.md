@@ -5,37 +5,30 @@
 
 <br />
 
-<!-- DYNAMIC ANIMATED TYPING TAGLINE -->
-<div align="center">
-  <a href="https://think-space.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=00F0FF&center=true&vCenter=true&multiline=false&width=760&height=42&lines=Architecting+Intelligent+AI+Systems+%26+Deep+Learning+Pipelines;Crafting+3D+Web+Experiences+%26+High-Performance+Full-Stack+Apps;Building+Scalable+Automation+%26+Cloud-Native+Platforms;Founder+%40+ThinkSpace.dev+%7C+Open+to+Elite+Collaborations" alt="Animated Typing Tagline" />
-  </a>
-</div>
-
 <!-- INTERACTIVE SOCIAL & LIVE METRICS DOCK -->
 <div align="center">
   <p align="center">
     <a href="https://nouman-sajid-portfolio.vercel.app/">
-      <img src="https://img.shields.io/badge/3D_Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00F0FF&labelColor=161B22" alt="3D Portfolio" />
+      <img src="https://img.shields.io/badge/3D_Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=38BDF8&labelColor=0D1117" alt="3D Portfolio" />
     </a>
     <a href="https://think-space.dev">
-      <img src="https://img.shields.io/badge/ThinkSpace.dev-0D1117?style=for-the-badge&logo=sparkles&logoColor=FF007F&labelColor=161B22" alt="ThinkSpace.dev" />
+      <img src="https://img.shields.io/badge/ThinkSpace.dev-161B22?style=for-the-badge&logo=sparkles&logoColor=818CF8&labelColor=0D1117" alt="ThinkSpace.dev" />
     </a>
     <a href="https://linkedin.com/in/nouman-sajid-7199803a5">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0D1117" alt="LinkedIn" />
     </a>
     <a href="mailto:noumansajid623@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0&labelColor=0D1117" alt="Email" />
     </a>
     <a href="https://github.com/nouman-io">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="GitHub" />
     </a>
   </p>
 
   <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=nouman-io&label=PROFILE+VIEWS&color=7F00FF&style=flat-square" alt="Profile Views" />
-    <img src="https://img.shields.io/github/followers/nouman-io?label=FOLLOWERS&style=flat-square&color=00F0FF&labelColor=0D1117&logo=github&logoColor=white" alt="GitHub Followers" />
-    <img src="https://img.shields.io/github/stars/nouman-io?affiliations=OWNER&label=TOTAL+STARS&style=flat-square&color=FF007F&labelColor=0D1117&logo=github&logoColor=white" alt="GitHub Stars" />
+    <img src="https://komarev.com/ghpvc/?username=nouman-io&label=PROFILE+VIEWS&color=161B22&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/nouman-io?label=FOLLOWERS&style=flat-square&color=38BDF8&labelColor=161B22&logo=github&logoColor=E2E8F0" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/stars/nouman-io?affiliations=OWNER&label=TOTAL+STARS&style=flat-square&color=818CF8&labelColor=161B22&logo=github&logoColor=E2E8F0" alt="GitHub Stars" />
   </p>
 </div>
 
@@ -77,7 +70,7 @@ class NoumanSajid:
 </details>
 
 <div align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Divider" />
+  <img src="./assets/neon-divider.svg" width="100%" alt="Section Divider" />
 </div>
 
 <!-- CORE ENGINEERING DOMAINS & TECH ARSENAL -->
@@ -98,76 +91,55 @@ class NoumanSajid:
 <div align="center">
   <p><b>Languages &amp; Frameworks</b></p>
   <p>
-    <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
-    <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-    <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
-    <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=.net&logoColor=white" alt=".NET" />
-    <img src="https://img.shields.io/badge/Flask-%23000.svg?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+    <img src="https://img.shields.io/badge/C++-%23161B22.svg?style=flat-square&logo=c%2B%2B&logoColor=38BDF8" alt="C++" />
+    <img src="https://img.shields.io/badge/C%23-%23161B22.svg?style=flat-square&logo=csharp&logoColor=818CF8" alt="C#" />
+    <img src="https://img.shields.io/badge/Python-%23161B22.svg?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
+    <img src="https://img.shields.io/badge/TypeScript-%23161B22.svg?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/React-%23161B22.svg?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+    <img src="https://img.shields.io/badge/.NET-%23161B22.svg?style=flat-square&logo=.net&logoColor=818CF8" alt=".NET" />
+    <img src="https://img.shields.io/badge/Flask-%23161B22.svg?style=flat-square&logo=flask&logoColor=E2E8F0" alt="Flask" />
   </p>
 
   <p><b>Data, Cloud &amp; DevOps</b></p>
   <p>
-    <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-    <img src="https://img.shields.io/badge/Docker-%232496ED.svg?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-    <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white" alt="Git" />
-    <img src="https://img.shields.io/badge/Vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-    <img src="https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-    <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-    <img src="https://img.shields.io/badge/Pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-    <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white" alt="Heroku" />
-    <img src="https://img.shields.io/badge/DigitalOcean-%230080FF.svg?style=flat-square&logo=digitalocean&logoColor=white" alt="DigitalOcean" />
-    <img src="https://img.shields.io/badge/Aiven-FF4351?style=flat-square&logo=aiven&logoColor=white" alt="Aiven" />
-    <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+    <img src="https://img.shields.io/badge/Supabase-%23161B22.svg?style=flat-square&logo=supabase&logoColor=38BDF8" alt="Supabase" />
+    <img src="https://img.shields.io/badge/Docker-%23161B22.svg?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
+    <img src="https://img.shields.io/badge/Linux-%23161B22.svg?style=flat-square&logo=linux&logoColor=E2E8F0" alt="Linux" />
+    <img src="https://img.shields.io/badge/Git-%23161B22.svg?style=flat-square&logo=git&logoColor=E2E8F0" alt="Git" />
+    <img src="https://img.shields.io/badge/Vercel-%23161B22.svg?style=flat-square&logo=vercel&logoColor=E2E8F0" alt="Vercel" />
+    <img src="https://img.shields.io/badge/TailwindCSS-%23161B22.svg?style=flat-square&logo=tailwind-css&logoColor=38BDF8" alt="TailwindCSS" />
+    <img src="https://img.shields.io/badge/NumPy-%23161B22.svg?style=flat-square&logo=numpy&logoColor=818CF8" alt="NumPy" />
+    <img src="https://img.shields.io/badge/Pandas-%23161B22.svg?style=flat-square&logo=pandas&logoColor=818CF8" alt="Pandas" />
+    <img src="https://img.shields.io/badge/Heroku-%23161B22.svg?style=flat-square&logo=heroku&logoColor=818CF8" alt="Heroku" />
+    <img src="https://img.shields.io/badge/DigitalOcean-%23161B22.svg?style=flat-square&logo=digitalocean&logoColor=38BDF8" alt="DigitalOcean" />
+    <img src="https://img.shields.io/badge/Aiven-%23161B22.svg?style=flat-square&logo=aiven&logoColor=818CF8" alt="Aiven" />
+    <img src="https://img.shields.io/badge/Cloudinary-%23161B22.svg?style=flat-square&logo=cloudinary&logoColor=38BDF8" alt="Cloudinary" />
   </p>
 </div>
 
 <div align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Divider" />
-</div>
-
-<!-- FEATURED WORK — CLICKABLE ANIMATED PROJECT SHOWCASE -->
-<h2 align="center">🚀 Featured Work &amp; Live Platforms</h2>
-
-<div align="center">
-  <a href="https://think-space.dev">
-    <img src="./assets/project-thinkspace.svg" width="32%" alt="ThinkSpace.dev — Featured Platform" />
-  </a>
-  <a href="https://nouman-sajid-portfolio.vercel.app/">
-    <img src="./assets/project-portfolio.svg" width="32%" alt="3D Interactive Portfolio — Live Demo" />
-  </a>
-  <a href="https://pakjobportal.vercel.app/">
-    <img src="./assets/project-pakjobportal.svg" width="32%" alt="PakJobPortal — Full-Stack App" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Divider" />
+  <img src="./assets/neon-divider.svg" width="100%" alt="Section Divider" />
 </div>
 
 <!-- LIVE GITHUB TELEMETRY & CONTRIBUTIONS -->
 <h2 align="center">📈 Live GitHub Telemetry &amp; Contributions</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nouman-io&bg_color=0D1117&border_color=30363D&title_color=00F0FF&icon_color=FF007F&text_color=E6EDF3&include_all_commits=true&count_private=true&show_icons=true&border_radius=12" width="49%" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=nouman-io&background=0D1117&border=30363D&ring=00F0FF&fire=FF007F&currStreakLabel=00F0FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&border_radius=12" width="49%" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nouman-io&bg_color=0D1117&border_color=262C36&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&include_all_commits=true&count_private=true&show_icons=true&border_radius=12" width="49%" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=nouman-io&background=0D1117&border=262C36&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&border_radius=12" width="49%" alt="GitHub Streak Stats" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nouman-io&bg_color=0D1117&border_color=30363D&title_color=00F0FF&text_color=E6EDF3&layout=compact&border_radius=12" width="52%" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nouman-io&bg_color=0D1117&border_color=262C36&title_color=38BDF8&text_color=C9D1D9&layout=compact&border_radius=12" width="52%" alt="Top Languages" />
 </div>
 
 <br />
 
 <!-- LIVE 31-DAY CONTRIBUTION VELOCITY GRAPH -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nouman-io&bg_color=0D1117&color=00F0FF&line=7F00FF&point=FF007F&area=true&hide_border=false&border_color=30363D&radius=12" width="100%" alt="Live 31-Day Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nouman-io&bg_color=0D1117&color=94A3B8&line=38BDF8&point=E2E8F0&area=true&area_color=1E293B&hide_border=false&border_color=262C36&radius=12" width="100%" alt="Live 31-Day Contribution Activity Graph" />
 </div>
 
 <br />
@@ -183,7 +155,7 @@ class NoumanSajid:
 
 <br />
 
-<!-- FOOTER CYBER WAVE BANNER -->
+<!-- FOOTER BANNER -->
 <div align="center">
-  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Cyber Wave Banner" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Banner" />
 </div>

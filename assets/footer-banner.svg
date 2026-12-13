@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Footer Banner — Crafted with Code, AI and Precision">
   <defs>
     <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="0%" stop-color="#090D14"/>
       <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
     <linearGradient id="footWave1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#7F00FF" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#FF007F" stop-opacity="0.45"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.24"/>
     </linearGradient>
     <linearGradient id="footWave2" x1="100%" y1="0%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#FF007F" stop-opacity="0.3"/>
-      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.3"/>
-      <stop offset="100%" stop-color="#7F00FF" stop-opacity="0.3"/>
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.16"/>
     </linearGradient>
     <linearGradient id="footText" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF"/>
-      <stop offset="50%" stop-color="#E6EDF3"/>
-      <stop offset="100%" stop-color="#FF007F"/>
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
     </linearGradient>
     <clipPath id="footClip">
       <rect x="2" y="2" width="1196" height="136" rx="16" ry="16"/>
@@ -31,42 +31,42 @@
   <g clip-path="url(#footClip)">
     <rect x="0" y="0" width="1200" height="140" fill="url(#footBg)"/>
 
-    <!-- Top Flowing Cyber Waves -->
+    <!-- Top Flowing Waves -->
     <path fill="url(#footWave2)">
-      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
         values="
-          M 0 0 L 1200 0 L 1200 42 Q 950 68 700 40 T 200 56 L 0 38 Z;
-          M 0 0 L 1200 0 L 1200 54 Q 950 28 700 56 T 200 36 L 0 52 Z;
-          M 0 0 L 1200 0 L 1200 42 Q 950 68 700 40 T 200 56 L 0 38 Z
+          M 0 0 L 1200 0 L 1200 42 Q 950 66 700 40 T 200 54 L 0 38 Z;
+          M 0 0 L 1200 0 L 1200 52 Q 950 28 700 54 T 200 36 L 0 50 Z;
+          M 0 0 L 1200 0 L 1200 42 Q 950 66 700 40 T 200 54 L 0 38 Z
         "/>
     </path>
 
     <path fill="url(#footWave1)">
-      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+      <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
         values="
-          M 0 0 L 1200 0 L 1200 30 Q 900 55 600 28 T 0 42 Z;
-          M 0 0 L 1200 0 L 1200 44 Q 900 18 600 44 T 0 28 Z;
-          M 0 0 L 1200 0 L 1200 30 Q 900 55 600 28 T 0 42 Z
+          M 0 0 L 1200 0 L 1200 30 Q 900 52 600 28 T 0 42 Z;
+          M 0 0 L 1200 0 L 1200 42 Q 900 18 600 42 T 0 28 Z;
+          M 0 0 L 1200 0 L 1200 30 Q 900 52 600 28 T 0 42 Z
         "/>
     </path>
 
-    <!-- Rising Ambient Sparks -->
+    <!-- Subtle Rising Sparks -->
     <g>
-      <circle cx="140" cy="120" r="2" fill="#00F0FF">
-        <animate attributeName="cy" values="130;55" dur="4.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.9;0" dur="4.2s" repeatCount="indefinite"/>
+      <circle cx="140" cy="120" r="1.8" fill="#38BDF8">
+        <animate attributeName="cy" values="130;55" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="4.8s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="320" cy="125" r="1.8" fill="#7F00FF">
-        <animate attributeName="cy" values="132;48" dur="5.1s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.9;0" dur="5.1s" repeatCount="indefinite"/>
+      <circle cx="320" cy="125" r="1.6" fill="#818CF8">
+        <animate attributeName="cy" values="132;48" dur="5.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="5.6s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="880" cy="122" r="2" fill="#FF007F">
-        <animate attributeName="cy" values="130;50" dur="4.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.9;0" dur="4.6s" repeatCount="indefinite"/>
+      <circle cx="880" cy="122" r="1.8" fill="#7DD3FC">
+        <animate attributeName="cy" values="130;50" dur="5.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="5.1s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1050" cy="128" r="1.8" fill="#3ECF8E">
-        <animate attributeName="cy" values="134;58" dur="3.9s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.9;0" dur="3.9s" repeatCount="indefinite"/>
+      <circle cx="1050" cy="128" r="1.6" fill="#818CF8">
+        <animate attributeName="cy" values="134;58" dur="4.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="4.4s" repeatCount="indefinite"/>
       </circle>
     </g>
 
@@ -79,5 +79,5 @@
     </text>
   </g>
 
-  <rect x="2" y="2" width="1196" height="136" rx="16" ry="16" fill="none" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="136" rx="16" ry="16" fill="none" stroke="#262C36" stroke-width="1.5"/>
 </svg>

@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Neon section divider">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Section divider">
   <defs>
     <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#00F0FF" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#7F00FF" stop-opacity="1"/>
-      <stop offset="70%" stop-color="#FF007F" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#FF007F" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
     </linearGradient>
     <filter id="glow" x="-10%" y="-100%" width="120%" height="300%">
-      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -16,25 +14,21 @@
     </filter>
   </defs>
 
-  <!-- Base Dark Rail -->
-  <rect x="20" y="11" width="1160" height="2" rx="1" fill="#1F2937"/>
+  <!-- Minimal Slate Hairline -->
+  <rect x="20" y="11" width="1160" height="1.5" rx="0.75" fill="#21262D"/>
 
-  <!-- Sweeping Laser Pulse -->
-  <rect x="-260" y="10.5" width="280" height="3" rx="1.5" fill="url(#pulseGrad)" filter="url(#glow)">
-    <animate attributeName="x" values="-280;1200" dur="6s" repeatCount="indefinite"/>
+  <!-- Subtle Ice-Blue Glide -->
+  <rect x="-260" y="11" width="260" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#glow)">
+    <animate attributeName="x" values="-260;1200" dur="6.5s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Subtle Side Nodes -->
-  <circle cx="24" cy="12" r="2.5" fill="#00F0FF" opacity="0.7"/>
-  <circle cx="1176" cy="12" r="2.5" fill="#FF007F" opacity="0.7"/>
+  <!-- Subtle Side Dots -->
+  <circle cx="24" cy="12" r="2" fill="#30363D"/>
+  <circle cx="1176" cy="12" r="2" fill="#30363D"/>
 
-  <!-- Pulsing Central Diamond Core -->
+  <!-- Muted Slate-Blue Center Diamond -->
   <g transform="translate(600, 12)">
-    <polygon points="0,-6 6,0 0,6 -6,0" fill="#0D1117" stroke="#00F0FF" stroke-width="1.5" filter="url(#glow)">
-      <animate attributeName="stroke" values="#00F0FF;#7F00FF;#FF007F;#00F0FF" dur="4s" repeatCount="indefinite"/>
-    </polygon>
-    <circle cx="0" cy="0" r="2" fill="#E6EDF3">
-      <animate attributeName="r" values="1.5;3;1.5" dur="2s" repeatCount="indefinite"/>
-    </circle>
+    <polygon points="0,-5 5,0 0,5 -5,0" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="1.5" fill="#7DD3FC" opacity="0.8"/>
   </g>
 </svg>
