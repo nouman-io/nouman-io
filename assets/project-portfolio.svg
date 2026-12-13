@@ -19,32 +19,15 @@
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
-      @keyframes laserTrace {
-        0% { stroke-dashoffset: 100; }
-        100% { stroke-dashoffset: 0; }
-      }
-      @keyframes hexSpin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-      }
-      .laser-border {
-        stroke-dasharray: 28 72;
-        animation: laserTrace 7.5s linear 2.5s infinite;
-      }
-      .hex-spin {
-        transform-origin: 20px 20px;
-        animation: hexSpin 18s linear infinite;
-      }
     </style>
   </defs>
 
-  <rect x="3" y="3" width="374" height="224" rx="16" fill="url(#pfBg)" stroke="#2D1B3D" stroke-width="1.5"/>
-  <rect x="3" y="3" width="374" height="224" rx="16" fill="none" stroke="url(#pfLaser)" stroke-width="2" pathLength="100" class="laser-border" filter="url(#pfGlow)"/>
+  <rect x="3" y="3" width="374" height="224" rx="16" fill="url(#pfBg)" stroke="url(#pfLaser)" stroke-opacity="0.55" stroke-width="1.5"/>
 
   <!-- Top Row: Animated Rotating 3D Wireframe Hexagon Icon + Pill -->
   <g transform="translate(22, 20)">
     <rect x="0" y="0" width="40" height="40" rx="11" fill="#070B14" stroke="#FF007F" stroke-opacity="0.55"/>
-    <g class="hex-spin">
+    <g>
       <polygon points="20,9 29.5,14.5 29.5,25.5 20,31 10.5,25.5 10.5,14.5" fill="none" stroke="#FF007F" stroke-width="1.5"/>
       <line x1="20" y1="9" x2="20" y2="20" stroke="#A855F7" stroke-width="1.2"/>
       <line x1="29.5" y1="25.5" x2="20" y2="20" stroke="#A855F7" stroke-width="1.2"/>
@@ -81,9 +64,7 @@
   <!-- Bottom CTA Bar -->
   <g transform="translate(22, 186)">
     <rect x="0" y="0" width="336" height="28" rx="8" fill="#FF007F" fill-opacity="0.14" stroke="#FF007F" stroke-opacity="0.5"/>
-    <circle cx="16" cy="14" r="3.5" fill="#FF007F">
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
-    </circle>
+    <circle cx="16" cy="14" r="3.5" fill="#FF007F"/>
     <text x="172" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E6EDF3" letter-spacing="0.8">EXPLORE LIVE DEMO  ↗</text>
   </g>
 </svg>
