@@ -125,7 +125,7 @@ class NoumanSajid:
 <h2 align="center">📈 Live GitHub Telemetry &amp; Contributions</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nouman-io&bg_color=0D1117&border_color=262C36&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&include_all_commits=true&count_private=true&show_icons=true&border_radius=12" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nouman-io&bg_color=0D1117&border_color=262C36&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&count_private=true&show_icons=true&border_radius=12" width="49%" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com/?user=nouman-io&background=0D1117&border=262C36&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&border_radius=12" width="49%" alt="GitHub Streak Stats" />
 </div>
 
