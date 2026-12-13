@@ -8,7 +8,7 @@
       <stop offset="100%" stop-color="#FF007F" stop-opacity="0"/>
     </linearGradient>
     <filter id="glow" x="-10%" y="-100%" width="120%" height="300%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feGaussianBlur stdDeviation="2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -21,7 +21,7 @@
 
   <!-- Sweeping Laser Pulse -->
   <rect x="-260" y="10.5" width="280" height="3" rx="1.5" fill="url(#pulseGrad)" filter="url(#glow)">
-    <animate attributeName="x" values="-280;1200" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="-280;1200" dur="6s" repeatCount="indefinite"/>
   </rect>
 
   <!-- Subtle Side Nodes -->

@@ -8,7 +8,7 @@
 <!-- DYNAMIC ANIMATED TYPING TAGLINE -->
 <div align="center">
   <a href="https://think-space.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&multiline=false&width=760&height=42&lines=Architecting+Intelligent+AI+Systems+%26+Deep+Learning+Pipelines;Crafting+3D+Web+Experiences+%26+High-Performance+Full-Stack+Apps;Building+Scalable+Automation+%26+Cloud-Native+Platforms;Founder+%40+ThinkSpace.dev+%7C+Open+to+Elite+Collaborations" alt="Animated Typing Tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=00F0FF&center=true&vCenter=true&multiline=false&width=760&height=42&lines=Architecting+Intelligent+AI+Systems+%26+Deep+Learning+Pipelines;Crafting+3D+Web+Experiences+%26+High-Performance+Full-Stack+Apps;Building+Scalable+Automation+%26+Cloud-Native+Platforms;Founder+%40+ThinkSpace.dev+%7C+Open+to+Elite+Collaborations" alt="Animated Typing Tagline" />
   </a>
 </div>
 
@@ -39,9 +39,7 @@
   </p>
 </div>
 
-<div align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Divider" />
-</div>
+<br />
 
 <!-- INTERACTIVE TERMINAL & NEURAL CORE BIO -->
 <h2 align="center">👨‍💻 System Identity &amp; Neural Core</h2>
@@ -151,8 +149,8 @@ class NoumanSajid:
   <img src="./assets/neon-divider.svg" width="100%" alt="Neon Divider" />
 </div>
 
-<!-- LIVE GITHUB ANALYTICS DASHBOARD -->
-<h2 align="center">📈 Live GitHub Telemetry &amp; Analytics</h2>
+<!-- LIVE GITHUB TELEMETRY & CONTRIBUTIONS -->
+<h2 align="center">📈 Live GitHub Telemetry &amp; Contributions</h2>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nouman-io&bg_color=0D1117&border_color=30363D&title_color=00F0FF&icon_color=FF007F&text_color=E6EDF3&include_all_commits=true&count_private=true&show_icons=true&border_radius=12" width="49%" alt="GitHub Stats" />
@@ -167,21 +165,20 @@ class NoumanSajid:
 
 <br />
 
-<details>
-  <summary><b>📈 View Live 31-Day Contribution Activity Graph</b></summary>
-  <br />
-  <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=nouman-io&bg_color=0D1117&color=00F0FF&line=7F00FF&point=FF007F&area=true&hide_border=false&border_color=30363D" width="100%" alt="31-Day Contribution Activity Graph" />
-  </div>
-</details>
+<!-- LIVE 31-DAY CONTRIBUTION VELOCITY GRAPH -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nouman-io&bg_color=0D1117&color=00F0FF&line=7F00FF&point=FF007F&area=true&hide_border=false&border_color=30363D&radius=12" width="100%" alt="Live 31-Day Contribution Activity Graph" />
+</div>
 
 <br />
 
-<!-- ANIMATED CONTRIBUTION SNAKE -->
+<!-- REAL AUTO-UPDATING CONTRIBUTION SNAKE (POWERED BY GITHUB ACTIONS) -->
 <div align="center">
-  <img src="./assets/contribution-snake.svg" width="100%" alt="Animated Contribution Snake" />
-  <!-- Once .github/workflows/snake.yml runs on GitHub, you can optionally switch the src above to the live output branch SVG:
-       https://raw.githubusercontent.com/nouman-io/nouman-io/output/github-contribution-grid-snake-dark.svg -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nouman-io/nouman-io/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nouman-io/nouman-io/output/github-contribution-grid-snake.svg" />
+    <img alt="Live GitHub Contribution Snake" src="https://raw.githubusercontent.com/nouman-io/nouman-io/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 <br />

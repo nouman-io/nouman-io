@@ -14,16 +14,11 @@
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
-      @keyframes floatSlow {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-3px); }
-      }
       @keyframes spinSlow {
         0% { transform: rotate(0deg); }
         100% { transform: rotate(360deg); }
       }
-      .float-icon { animation: floatSlow 3.5s ease-in-out infinite; }
-      .cloud-orbit { transform-origin: 42px 46px; animation: spinSlow 10s linear infinite; }
+      .cloud-orbit { transform-origin: 42px 46px; animation: spinSlow 18s linear infinite; }
     </style>
   </defs>
 
@@ -32,7 +27,7 @@
     <rect x="0" y="0" width="275" height="186" rx="16" fill="url(#cardBg)" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.4"/>
     <rect x="0" y="0" width="275" height="4" rx="2" fill="#00F0FF" opacity="0.8"/>
     <!-- Animated Neural Graph Icon -->
-    <g class="float-icon" filter="url(#glowIcon)">
+    <g filter="url(#glowIcon)">
       <rect x="20" y="24" width="44" height="44" rx="12" fill="#070B14" stroke="#00F0FF" stroke-opacity="0.5"/>
       <line x1="31" y1="38" x2="42" y2="46" stroke="#00F0FF" stroke-width="1.4"/>
       <line x1="31" y1="54" x2="42" y2="46" stroke="#00F0FF" stroke-width="1.4"/>
@@ -41,7 +36,7 @@
       <circle cx="31" cy="38" r="2.8" fill="#00F0FF"/>
       <circle cx="31" cy="54" r="2.8" fill="#00F0FF"/>
       <circle cx="42" cy="46" r="3.6" fill="#E6EDF3">
-        <animate attributeName="r" values="3;4.6;3" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="3.2;4.2;3.2" dur="3.5s" repeatCount="indefinite"/>
       </circle>
       <circle cx="53" cy="38" r="2.8" fill="#00F0FF"/>
       <circle cx="53" cy="54" r="2.8" fill="#00F0FF"/>
@@ -53,9 +48,7 @@
     <text x="20" y="148" class="mono" font-size="11" fill="#00F0FF">Python • NumPy • Pandas</text>
     <!-- Glowing Power Bar -->
     <rect x="20" y="164" width="235" height="5" rx="2.5" fill="#161B22"/>
-    <rect x="20" y="164" width="210" height="5" rx="2.5" fill="#00F0FF">
-      <animate attributeName="width" values="185;228;185" dur="3.8s" repeatCount="indefinite"/>
-    </rect>
+    <rect x="20" y="164" width="210" height="5" rx="2.5" fill="#00F0FF"/>
   </g>
 
   <!-- Card 2: Full-Stack Web (x=315, w=275) -->
@@ -63,7 +56,7 @@
     <rect x="0" y="0" width="275" height="186" rx="16" fill="url(#cardBg)" stroke="#7F00FF" stroke-opacity="0.5" stroke-width="1.4"/>
     <rect x="0" y="0" width="275" height="4" rx="2" fill="#7F00FF" opacity="0.85"/>
     <!-- Animated Code/UI Layers Icon -->
-    <g class="float-icon" filter="url(#glowIcon)">
+    <g filter="url(#glowIcon)">
       <rect x="20" y="24" width="44" height="44" rx="12" fill="#070B14" stroke="#7F00FF" stroke-opacity="0.6"/>
       <path d="M 35 40 L 29 46 L 35 52" fill="none" stroke="#A855F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M 49 40 L 55 46 L 49 52" fill="none" stroke="#A855F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -77,9 +70,7 @@
     <text x="20" y="120" class="sans" font-size="12.5" fill="#8B949E">&amp; ultra-fast API backends.</text>
     <text x="20" y="148" class="mono" font-size="11" fill="#A855F7">TypeScript • React • Flask</text>
     <rect x="20" y="164" width="235" height="5" rx="2.5" fill="#161B22"/>
-    <rect x="20" y="164" width="205" height="5" rx="2.5" fill="#7F00FF">
-      <animate attributeName="width" values="180;222;180" dur="4.2s" repeatCount="indefinite"/>
-    </rect>
+    <rect x="20" y="164" width="205" height="5" rx="2.5" fill="#7F00FF"/>
   </g>
 
   <!-- Card 3: Systems & Backend (x=610, w=275) -->
@@ -87,7 +78,7 @@
     <rect x="0" y="0" width="275" height="186" rx="16" fill="url(#cardBg)" stroke="#FF007F" stroke-opacity="0.45" stroke-width="1.4"/>
     <rect x="0" y="0" width="275" height="4" rx="2" fill="#FF007F" opacity="0.85"/>
     <!-- Animated Server Core Pulse Icon -->
-    <g class="float-icon" filter="url(#glowIcon)">
+    <g filter="url(#glowIcon)">
       <rect x="20" y="24" width="44" height="44" rx="12" fill="#070B14" stroke="#FF007F" stroke-opacity="0.55"/>
       <rect x="30" y="34" width="24" height="9" rx="2" fill="none" stroke="#FF007F" stroke-width="1.6"/>
       <rect x="30" y="48" width="24" height="9" rx="2" fill="none" stroke="#FF007F" stroke-width="1.6"/>
@@ -104,9 +95,7 @@
     <text x="20" y="120" class="sans" font-size="12.5" fill="#8B949E">APIs &amp; relational data models.</text>
     <text x="20" y="148" class="mono" font-size="11" fill="#FF007F">C++ • C# • .NET • Supabase</text>
     <rect x="20" y="164" width="235" height="5" rx="2.5" fill="#161B22"/>
-    <rect x="20" y="164" width="198" height="5" rx="2.5" fill="#FF007F">
-      <animate attributeName="width" values="175;216;175" dur="4.5s" repeatCount="indefinite"/>
-    </rect>
+    <rect x="20" y="164" width="198" height="5" rx="2.5" fill="#FF007F"/>
   </g>
 
   <!-- Card 4: Cloud & DevOps (x=905, w=275) -->
@@ -114,7 +103,7 @@
     <rect x="0" y="0" width="275" height="186" rx="16" fill="url(#cardBg)" stroke="#3ECF8E" stroke-opacity="0.45" stroke-width="1.4"/>
     <rect x="0" y="0" width="275" height="4" rx="2" fill="#3ECF8E" opacity="0.85"/>
     <!-- Animated Orbiting Cloud/Container Icon -->
-    <g class="float-icon" filter="url(#glowIcon)">
+    <g filter="url(#glowIcon)">
       <rect x="20" y="24" width="44" height="44" rx="12" fill="#070B14" stroke="#3ECF8E" stroke-opacity="0.55"/>
       <g class="cloud-orbit">
         <circle cx="42" cy="46" r="12" fill="none" stroke="#3ECF8E" stroke-width="1.2" stroke-dasharray="6 4"/>
@@ -128,8 +117,6 @@
     <text x="20" y="120" class="sans" font-size="12.5" fill="#8B949E">&amp; resilient cloud infrastructure.</text>
     <text x="20" y="148" class="mono" font-size="11" fill="#3ECF8E">Docker • Linux • Vercel • DO</text>
     <rect x="20" y="164" width="235" height="5" rx="2.5" fill="#161B22"/>
-    <rect x="20" y="164" width="202" height="5" rx="2.5" fill="#3ECF8E">
-      <animate attributeName="width" values="180;220;180" dur="4s" repeatCount="indefinite"/>
-    </rect>
+    <rect x="20" y="164" width="202" height="5" rx="2.5" fill="#3ECF8E"/>
   </g>
 </svg>

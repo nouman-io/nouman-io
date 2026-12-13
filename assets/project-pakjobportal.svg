@@ -25,7 +25,7 @@
       }
       .laser-border {
         stroke-dasharray: 28 72;
-        animation: laserTrace 4.5s linear 3s infinite;
+        animation: laserTrace 7.5s linear 5s infinite;
       }
     </style>
   </defs>

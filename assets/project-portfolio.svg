@@ -29,11 +29,11 @@
       }
       .laser-border {
         stroke-dasharray: 28 72;
-        animation: laserTrace 4.5s linear 1.5s infinite;
+        animation: laserTrace 7.5s linear 2.5s infinite;
       }
       .hex-spin {
         transform-origin: 20px 20px;
-        animation: hexSpin 10s linear infinite;
+        animation: hexSpin 18s linear infinite;
       }
     </style>
   </defs>
