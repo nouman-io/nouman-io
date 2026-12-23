@@ -38,7 +38,7 @@
     <rect class="sweeper" x="62" y="84" width="81.6" height="96.6" rx="3" fill="#cf222e" fill-opacity="0.14" stroke="#e03131" stroke-width="1.2"/>
     
     <line x1="770" y1="68" x2="770" y2="194" stroke="#d0d7de" stroke-width="1"/>
-    <text x="788" y="90" font-size="24" font-weight="800" fill="#e03131">1,332</text>
+    <text x="788" y="90" font-size="24" font-weight="800" fill="#e03131">1,333</text>
     <text x="788" y="106" font-size="10.5" fill="#57606a">contributions this year</text>
 
     <text x="788" y="138" font-size="18" font-weight="700" fill="#1f2328">6 days</text>
