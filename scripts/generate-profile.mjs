@@ -511,13 +511,19 @@ function renderHero(data, themeName) {
   const H = 310;
   const rand = mulberry32(42);
 
-  // Portrait left side: 36x36 grid
+  // Portrait left side: auto-fitted & centered inside 274x274 frame (20,18)
   const pCols = portraitData.cols;
   const pRows = portraitData.rows;
-  const pCell = 6;
-  const pGap = 1.2;
-  const pStartX = 28;
-  const pStartY = 26;
+  const frameX = 20;
+  const frameY = 18;
+  const frameSize = 274;
+  const innerPad = 8;
+  const pGap = 1.1;
+  const pCell = (frameSize - innerPad * 2 - (pCols - 1) * pGap) / pCols;
+  const gridW = pCols * pCell + (pCols - 1) * pGap;
+  const gridH = pRows * pCell + (pRows - 1) * pGap;
+  const pStartX = frameX + (frameSize - gridW) / 2;
+  const pStartY = frameY + (frameSize - gridH) / 2;
 
   let portraitRects = "";
   for (let r = 0; r < pRows; r++) {
