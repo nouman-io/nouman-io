@@ -503,7 +503,47 @@ function sectionHeader(x, y, label, cmd, theme, width) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. HERO CARD (Animated Pixel-Mosaic Portrait + Dot-Matrix Name)
+// Smooth Red Tonal Ramp for HD Portrait Clarity
+// ---------------------------------------------------------------------------
+function portraitColor(v, themeName) {
+  const stops =
+    themeName === "dark"
+      ? [
+          [0.0, [36, 8, 10]],
+          [0.2, [78, 13, 17]],
+          [0.4, [132, 20, 24]],
+          [0.6, [192, 32, 36]],
+          [0.78, [238, 60, 58]],
+          [0.92, [255, 118, 106]],
+          [1.0, [255, 172, 160]],
+        ]
+      : [
+          [0.0, [248, 214, 214]],
+          [0.2, [242, 166, 166]],
+          [0.4, [232, 112, 112]],
+          [0.6, [214, 58, 58]],
+          [0.78, [182, 28, 34]],
+          [0.92, [136, 16, 26]],
+          [1.0, [92, 10, 18]],
+        ];
+  const t = Math.max(0, Math.min(1, v / 100));
+  for (let i = 0; i < stops.length - 1; i++) {
+    const [t0, c0] = stops[i];
+    const [t1, c1] = stops[i + 1];
+    if (t <= t1) {
+      const f = t1 > t0 ? (t - t0) / (t1 - t0) : 0;
+      const r = Math.round(c0[0] + (c1[0] - c0[0]) * f);
+      const g = Math.round(c0[1] + (c1[1] - c0[1]) * f);
+      const b = Math.round(c0[2] + (c1[2] - c0[2]) * f);
+      return `rgb(${r},${g},${b})`;
+    }
+  }
+  const last = stops[stops.length - 1][1];
+  return `rgb(${last[0]},${last[1]},${last[2]})`;
+}
+
+// ---------------------------------------------------------------------------
+// 1. HERO CARD (HD Pixel-Mosaic Portrait w/ 1s Radial Spread + Dot-Matrix Name)
 // ---------------------------------------------------------------------------
 function renderHero(data, themeName) {
   const t = THEMES[themeName];
@@ -518,42 +558,38 @@ function renderHero(data, themeName) {
   const frameY = 18;
   const frameSize = 274;
   const innerPad = 8;
-  const pGap = 1.1;
+  const pGap = 0.85;
   const pCell = (frameSize - innerPad * 2 - (pCols - 1) * pGap) / pCols;
+  const step = pCell + pGap;
   const gridW = pCols * pCell + (pCols - 1) * pGap;
   const gridH = pRows * pCell + (pRows - 1) * pGap;
   const pStartX = frameX + (frameSize - gridW) / 2;
   const pStartY = frameY + (frameSize - gridH) / 2;
+  const centerX = frameX + frameSize / 2;
+  const centerY = frameY + frameSize / 2;
 
-  let portraitRects = "";
+  // Group non-empty portrait cells into 12 radial rings for smooth 1s center-outward spread
+  const numRings = 12;
+  const ringBuckets = Array.from({ length: numRings }, () => "");
+  const maxDist = Math.hypot(pCols / 2, pRows / 2);
+
   for (let r = 0; r < pRows; r++) {
     for (let c = 0; c < pCols; c++) {
       const v = portraitData.matrix[r][c];
-      let idx = 0;
-      if (v === 0) idx = 0;
-      else if (v < 22) idx = 1;
-      else if (v < 36) idx = 2;
-      else if (v < 50) idx = 3;
-      else if (v < 64) idx = 4;
-      else if (v < 78) idx = 5;
-      else if (v < 90) idx = 6;
-      else idx = 7;
-
-      const x = (pStartX + c * (pCell + pGap)).toFixed(1);
-      const y = (pStartY + r * (pCell + pGap)).toFixed(1);
-      const color = t.portrait[idx];
-
-      if (idx === 0) {
-        portraitRects += `<rect x="${x}" y="${y}" width="${pCell}" height="${pCell}" rx="1.2" fill="${color}" opacity="0.55"/>`;
-      } else {
-        // Group delay into 8 smooth waves so CSS stays compact and silky
-        const wave = Math.floor(
-          ((c / pCols) * 0.45 + (r / pRows) * 0.35 + rand() * 0.35) * 8
-        );
-        const cls = `pw${Math.min(7, wave)}`;
-        portraitRects += `<rect class="pcell ${cls}" x="${x}" y="${y}" width="${pCell}" height="${pCell}" rx="1.2" fill="${color}"/>`;
-      }
+      if (v <= 0) continue;
+      const x = (pStartX + c * step).toFixed(2);
+      const y = (pStartY + r * step).toFixed(2);
+      const color = portraitColor(v, themeName);
+      const dist = Math.hypot(c - (pCols - 1) / 2, r - (pRows - 1) * 0.44);
+      const ring = Math.min(numRings - 1, Math.floor((dist / maxDist) * numRings));
+      ringBuckets[ring] += `<rect x="${x}" y="${y}" width="${pCell.toFixed(2)}" height="${pCell.toFixed(2)}" rx="0.9" fill="${color}"/>`;
     }
+  }
+
+  let portraitRingsSvg = "";
+  for (let k = 0; k < numRings; k++) {
+    if (!ringBuckets[k]) continue;
+    portraitRingsSvg += `<g class="pring pr${k}">${ringBuckets[k]}</g>`;
   }
 
   // Dot-matrix word "NOUMAN" on right side
@@ -568,7 +604,6 @@ function renderHero(data, themeName) {
   let nameRects = "";
   let ambientRects = "";
 
-  // Subtle ambient background scatter squares around the word (like video 00:00-00:02)
   for (let i = 0; i < 6; i++) {
     const lx = wordStartX + i * (letterCols * (cell + gap) + letterGap);
     const glyph = PIXEL_FONT[word[i]] || PIXEL_FONT.N;
@@ -582,60 +617,68 @@ function renderHero(data, themeName) {
           const color = hot ? t.accentBright : t.accent;
           nameRects += `<rect class="ncell nw${Math.min(9, w)}" x="${px}" y="${py}" width="${cell}" height="${cell}" rx="2.4" fill="${color}" ${hot && themeName === "dark" ? 'filter="url(#redGlow)"' : ""}/>`;
         } else {
-          // Very dim inactive contribution square grid behind the letters
           ambientRects += `<rect x="${px}" y="${py}" width="${cell}" height="${cell}" rx="2.4" fill="${t.empty}" opacity="0.65"/>`;
         }
       }
     }
   }
 
-  // Build wave animations (build -> hold -> clear -> loop over 9s)
+  // 1-second delay, then radial spread outward ring-by-ring, hold crystal clear, loop cleanly
   let waveCss = "";
-  for (let i = 0; i < 8; i++) {
-    const on = (i * 2.4 + 2).toFixed(1);
-    const full = (i * 2.4 + 9).toFixed(1);
-    waveCss += `.pw${i}{animation:pBuild 9s ${-(0.02 * i).toFixed(2)}s infinite ease-out;}`;
-    waveCss += `.pw${i}{animation-delay:${(i * 0.14).toFixed(2)}s;}`;
+  for (let k = 0; k < numRings; k++) {
+    // 1.00s base delay + 0.055s stagger per ring
+    const delay = (1.0 + k * 0.055).toFixed(3);
+    waveCss += `.pr${k}{animation:pSpread 11s ${delay}s infinite cubic-bezier(0.22, 1, 0.36, 1) both;}`;
   }
   for (let i = 0; i < 10; i++) {
-    waveCss += `.nw${i}{animation:nBuild 9s ${(i * 0.13).toFixed(2)}s infinite ease-in-out;}`;
+    waveCss += `.nw${i}{animation:nBuild 11s ${(0.8 + i * 0.09).toFixed(2)}s infinite ease-in-out both;}`;
   }
 
   const styles = `
-    @keyframes pBuild {
-      0% { opacity: 0.08; }
-      14% { opacity: 1; }
-      74% { opacity: 1; }
-      88% { opacity: 0.18; }
-      100% { opacity: 0.08; }
+    .pring {
+      transform-origin: ${centerX.toFixed(1)}px ${centerY.toFixed(1)}px;
+    }
+    @keyframes pSpread {
+      0% { opacity: 0; transform: scale(0.15); }
+      11% { opacity: 1; transform: scale(1.025); }
+      15% { opacity: 1; transform: scale(1); }
+      84% { opacity: 1; transform: scale(1); }
+      92% { opacity: 0; transform: scale(0.25); }
+      100% { opacity: 0; transform: scale(0.15); }
     }
     @keyframes nBuild {
-      0% { opacity: 0.12; }
+      0% { opacity: 0.10; }
       12% { opacity: 1; }
-      38% { opacity: 0.92; }
-      44% { opacity: 1; }
-      75% { opacity: 1; }
-      88% { opacity: 0.12; }
-      100% { opacity: 0.12; }
+      82% { opacity: 1; }
+      92% { opacity: 0.10; }
+      100% { opacity: 0.10; }
     }
     @keyframes fadeUp {
-      0%, 8% { opacity: 0; transform: translateY(4px); }
-      20%, 76% { opacity: 1; transform: translateY(0); }
-      90%, 100% { opacity: 0.25; transform: translateY(0); }
+      0%, 6% { opacity: 0; transform: translateY(4px); }
+      18%, 84% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0.25; transform: translateY(0); }
     }
     @keyframes blink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
-    .subtitle { animation: fadeUp 9s infinite ease-out; }
+    .subtitle { animation: fadeUp 11s infinite ease-out; }
     .cursor { animation: blink 1.1s infinite; }
     ${waveCss}
   `;
 
   const body = `
+  <!-- Subtle background square grid pattern inside portrait frame -->
+  <defs>
+    <pattern id="pGrid" x="${pStartX.toFixed(2)}" y="${pStartY.toFixed(2)}" width="${step.toFixed(2)}" height="${step.toFixed(2)}" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="${pCell.toFixed(2)}" height="${pCell.toFixed(2)}" rx="0.9" fill="${t.empty}" opacity="0.55"/>
+    </pattern>
+  </defs>
+
   <!-- Left Portrait Frame -->
-  <rect x="20" y="18" width="274" height="274" rx="8" fill="${t.panelBg}" stroke="${t.border}" stroke-width="1"/>
-  ${portraitRects}
+  <rect x="${frameX}" y="${frameY}" width="${frameSize}" height="${frameSize}" rx="8" fill="${t.panelBg}" stroke="${t.border}" stroke-width="1"/>
+  <rect x="${pStartX.toFixed(2)}" y="${pStartY.toFixed(2)}" width="${gridW.toFixed(2)}" height="${gridH.toFixed(2)}" fill="url(#pGrid)"/>
+  ${portraitRingsSvg}
 
   <!-- Right Name Matrix & Bio -->
   ${ambientRects}
