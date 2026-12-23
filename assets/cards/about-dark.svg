@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-label="About git log graph">
+  <title>About git log graph</title>
+  <defs>
+    <filter id="redGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      
+    @keyframes rowIn {
+      0%, 4% { opacity: 0; transform: translateX(-6px); }
+      14%, 82% { opacity: 1; transform: translateX(0); }
+      94%, 100% { opacity: 0.15; transform: translateX(0); }
+    }
+    .crow { animation: rowIn 9.5s infinite ease-out; }
+    .r0 { animation-delay: 0.05s; }
+    .r1 { animation-delay: 0.25s; }
+    .r2 { animation-delay: 0.45s; }
+    .r3 { animation-delay: 0.65s; }
+    .r4 { animation-delay: 0.85s; }
+    .r5 { animation-delay: 1.05s; }
+  
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="267" rx="10" fill="#0a0a0c" stroke="#212128" stroke-width="1"/>
+  
+    
+  <rect x="28" y="27" width="9" height="9" rx="1.8" fill="#ef4444"/>
+  <text x="45" y="36" font-size="14" font-weight="700" fill="#f0f3f6">about</text>
+  <text x="104" y="36" font-size="12" fill="#7d8590">git log --graph</text>
+  <line x1="28" y1="50" x2="932" y2="50" stroke="#212128" stroke-width="1"/>
+    
+    <line class="gline" x1="42" y1="78" x2="42" y2="228" stroke="#ef4444" stroke-width="2" stroke-opacity="0.7"/>
+  
+    <g class="crow r0">
+      <rect x="36.5" y="72.5" width="11" height="11" rx="2" fill="#0a0a0c" stroke="#ff5555" stroke-width="2"/>
+         <rect x="39.5" y="75.5" width="5" height="5" rx="0.8" fill="#ff5555"/>
+      <text x="64" y="82" font-size="13.5" fill="#f0f3f6">
+        <tspan fill="#ef4444" font-weight="700">7a4f91c</tspan><tspan fill="#ff5555" font-weight="700"> (HEAD -&gt; main)</tspan>
+        <tspan fill="#f0f3f6">  shipping AI architectures &amp; clean full-stack web apps</tspan>
+      </text>
+      <text x="930" y="82" font-size="12" fill="#7d8590" text-anchor="end">today</text>
+    </g>
+    <g class="crow r1">
+      <rect x="37.5" y="103.5" width="9" height="9" rx="1.8" fill="#ef4444"/>
+      <text x="64" y="112" font-size="13.5" fill="#f0f3f6">
+        <tspan fill="#ef4444" font-weight="700">c3e2b08</tspan>
+        <tspan fill="#f0f3f6">  exploring deep learning pipelines &amp; high-performance UIs</tspan>
+      </text>
+      <text x="930" y="112" font-size="12" fill="#7d8590" text-anchor="end">this week</text>
+    </g>
+    <g class="crow r2">
+      <rect x="37.5" y="133.5" width="9" height="9" rx="1.8" fill="#ef4444"/>
+      <text x="64" y="142" font-size="13.5" fill="#f0f3f6">
+        <tspan fill="#ef4444" font-weight="700">91d4a72</tspan>
+        <tspan fill="#f0f3f6">  launched think-space.dev &amp; pakjobportal.vercel.app</tspan>
+      </text>
+      <text x="930" y="142" font-size="12" fill="#7d8590" text-anchor="end">2026</text>
+    </g>
+    <g class="crow r3">
+      <rect x="37.5" y="163.5" width="9" height="9" rx="1.8" fill="#ef4444"/>
+      <text x="64" y="172" font-size="13.5" fill="#f0f3f6">
+        <tspan fill="#ef4444" font-weight="700">5f81e3b</tspan>
+        <tspan fill="#f0f3f6">  engineered backends with Python, Flask, C#, .NET &amp; Supabase</tspan>
+      </text>
+      <text x="930" y="172" font-size="12" fill="#7d8590" text-anchor="end">2025</text>
+    </g>
+    <g class="crow r4">
+      <rect x="37.5" y="193.5" width="9" height="9" rx="1.8" fill="#ef4444"/>
+      <text x="64" y="202" font-size="13.5" fill="#f0f3f6">
+        <tspan fill="#ef4444" font-weight="700">2b07d44</tspan>
+        <tspan fill="#f0f3f6">  crafted interactive frontend experiences in React &amp; TypeScript</tspan>
+      </text>
+      <text x="930" y="202" font-size="12" fill="#7d8590" text-anchor="end">2025</text>
+    </g>
+    <g class="crow r5">
+      <rect x="37.5" y="223.5" width="9" height="9" rx="1.8" fill="#ef4444"/>
+      <text x="64" y="232" font-size="13.5" fill="#f0f3f6">
+        <tspan fill="#ef4444" font-weight="700">0d91a10</tspan>
+        <tspan fill="#f0f3f6">  init: Software Engineer &amp; AI Architect, Pakistan</tspan>
+      </text>
+      <text x="930" y="232" font-size="12" fill="#7d8590" text-anchor="end">2024</text>
+    </g>
+  
+</svg>

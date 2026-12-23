@@ -1,0 +1,59 @@
+{
+  "username": "nouman-io",
+  "name": "Nouman Sajid",
+  "displayWord": "NOUMAN",
+  "tagline": "Software Engineer & AI Architect building scalable systems",
+  "location": "Pakistan",
+  "stats": {
+    "commits": 420,
+    "prs": 28,
+    "issues": 14,
+    "stars": 19,
+    "repos": 24
+  },
+  "languages": [
+    { "name": "Python", "percent": 34.2 },
+    { "name": "TypeScript", "percent": 27.6 },
+    { "name": "C#", "percent": 16.4 },
+    { "name": "C++", "percent": 12.8 },
+    { "name": "JavaScript", "percent": 9.0 }
+  ],
+  "streak": {
+    "total": 420,
+    "current": 7,
+    "currentRange": "Active streak",
+    "longest": 24,
+    "longestRange": "Auto-updated daily"
+  },
+  "projects": [
+    {
+      "name": "think-space",
+      "description": "AI-powered thinking & workspace platform built for clean focus and fast workflows.",
+      "language": "TypeScript",
+      "tags": ["React", "AI", "Full-Stack"],
+      "url": "https://think-space.dev"
+    },
+    {
+      "name": "nouman-sajid-portfolio",
+      "description": "Personal interactive developer portfolio showcasing AI systems and web engineering.",
+      "language": "TypeScript",
+      "tags": ["React", "Tailwind", "Vercel"],
+      "url": "https://nouman-sajid-portfolio.vercel.app/"
+    },
+    {
+      "name": "pakjobportal",
+      "description": "Full-stack job discovery portal connecting talent with opportunities across Pakistan.",
+      "language": "JavaScript",
+      "tags": ["Full-Stack", "Database", "Vercel"],
+      "url": "https://pakjobportal.vercel.app/"
+    },
+    {
+      "name": "nouman-io",
+      "description": "Animated GitHub profile README built entirely out of contribution squares, auto-updated daily.",
+      "language": "JavaScript",
+      "tags": ["SVG", "Actions", "GraphQL"],
+      "url": "https://github.com/nouman-io/nouman-io"
+    }
+  ],
+  "calendar": null
+}
