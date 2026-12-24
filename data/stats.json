@@ -14,23 +14,23 @@
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 29.3
+      "percent": 29.1
     },
     {
       "name": "HTML",
-      "percent": 24.7
+      "percent": 24.4
     },
     {
       "name": "Python",
-      "percent": 23.7
+      "percent": 23.5
     },
     {
       "name": "TeX",
-      "percent": 13.6
+      "percent": 13.5
     },
     {
       "name": "JavaScript",
-      "percent": 8.7
+      "percent": 9.5
     }
   ],
   "streak": {
@@ -2027,6 +2027,11 @@
         "date": "2026-12-23",
         "count": 15,
         "level": 2
+      },
+      {
+        "date": "2026-12-24",
+        "count": 0,
+        "level": 0
       }
     ]
   ]
