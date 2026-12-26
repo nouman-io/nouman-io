@@ -5,7 +5,7 @@
   "tagline": "Software Engineer & AI Architect building scalable systems",
   "location": "Pakistan",
   "stats": {
-    "commits": 1317,
+    "commits": 1331,
     "prs": 5,
     "issues": 11,
     "stars": 35,
@@ -14,29 +14,29 @@
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 29.1
+      "percent": 29.8
     },
     {
       "name": "HTML",
-      "percent": 24.4
+      "percent": 24.2
     },
     {
       "name": "Python",
-      "percent": 23.5
+      "percent": 23.2
     },
     {
       "name": "TeX",
-      "percent": 13.5
+      "percent": 13.3
     },
     {
       "name": "JavaScript",
-      "percent": 9.5
+      "percent": 9.4
     }
   ],
   "streak": {
-    "total": 1352,
-    "current": 7,
-    "currentRange": "Dec 18 – Dec 24",
+    "total": 1366,
+    "current": 8,
+    "currentRange": "Dec 18 – Dec 25",
     "longest": 22,
     "longestRange": "Jul 18 – Aug 8"
   },
@@ -2035,6 +2035,11 @@
       },
       {
         "date": "2026-12-25",
+        "count": 14,
+        "level": 2
+      },
+      {
+        "date": "2026-12-26",
         "count": 0,
         "level": 0
       }
