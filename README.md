@@ -1,8 +1,10 @@
-# Nouman Sajid
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/header-light.svg" />
+  <img src="./assets/cards/header-dark.svg" width="100%" alt="Nouman Sajid — Software Engineer, Pakistan" />
+</picture>
 
-Software Engineer · Pakistan
-
-I build web applications, automation tools, and Python / TypeScript backends.
+<br />
 
 <p>
   <a href="https://github.com/nouman-io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-github-light.svg" /><img src="./assets/cards/link-github-dark.svg" height="30" alt="GitHub" /></picture></a>&nbsp;

@@ -276,6 +276,34 @@ async function fetchLiveStats(base, token) {
 }
 
 // ---------------------------------------------------------------------------
+// 0. HEADER CARD (crisp, typographic, zero-hype, aligned to 860px cards below)
+// ---------------------------------------------------------------------------
+function renderHeaderCard(data, themeName) {
+  const t = THEMES[themeName];
+  const W = 860;
+  const H = 114;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(data.name)} — Software Engineer">
+  <title>${esc(data.name)} — Software Engineer</title>
+  <defs>
+    <style>
+      text { font-family: ${FONT}; }
+      .mono { font-family: ${MONO}; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="6" fill="${t.bg}" stroke="${t.border}"/>
+  <rect x="24" y="28" width="3" height="58" rx="1.5" fill="${t.accent}"/>
+
+  <text x="40" y="51" font-size="26" font-weight="700" letter-spacing="-0.4" fill="${t.text}">${esc(data.name)}</text>
+  <text x="40" y="72" font-size="13" font-weight="500" fill="${t.muted}">Software Engineer  ·  ${esc(data.location || "Pakistan")}</text>
+  <text x="40" y="92" font-size="12.5" fill="${t.dim}">Building web applications, automation tools, and Python / TypeScript backends.</text>
+
+  <text x="${W - 24}" y="48" font-size="12" fill="${t.dim}" text-anchor="end" class="mono">@${esc(data.username)}</text>
+</svg>`;
+}
+
+// ---------------------------------------------------------------------------
 // 1. STATS & LANGUAGES CARD (exact numbers, linear stacked bar, zero hype)
 // ---------------------------------------------------------------------------
 function renderStatsCard(data, themeName) {
@@ -531,10 +559,13 @@ async function main() {
   }
 
   for (const theme of ["dark", "light"]) {
+    const headerSvg = renderHeaderCard(data, theme);
     const statsSvg = renderStatsCard(data, theme);
     const streakSvg = renderStreakCard(data, theme);
+    validateSvg(`header-${theme}.svg`, headerSvg);
     validateSvg(`stats-${theme}.svg`, statsSvg);
     validateSvg(`streak-${theme}.svg`, streakSvg);
+    fs.writeFileSync(path.join(OUT_DIR, `header-${theme}.svg`), headerSvg);
     fs.writeFileSync(path.join(OUT_DIR, `stats-${theme}.svg`), statsSvg);
     fs.writeFileSync(path.join(OUT_DIR, `streak-${theme}.svg`), streakSvg);
 
@@ -545,7 +576,7 @@ async function main() {
     }
   }
 
-  console.log("Generated and validated 12 SVGs in assets/cards/.");
+  console.log("Generated and validated 14 SVGs in assets/cards/.");
 }
 
 main();
