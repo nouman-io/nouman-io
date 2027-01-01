@@ -4,7 +4,12 @@ Software Engineer · Pakistan
 
 I build web applications, automation tools, and Python / TypeScript backends.
 
-[GitHub](https://github.com/nouman-io) · [LinkedIn](https://linkedin.com/in/nouman-sajid-7199803a5) · [Portfolio](https://nouman-sajid-portfolio.vercel.app/) · [Email](mailto:noumansajid623@gmail.com)
+<p>
+  <a href="https://github.com/nouman-io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-github-light.svg" /><img src="./assets/cards/link-github-dark.svg" height="30" alt="GitHub" /></picture></a>&nbsp;
+  <a href="https://linkedin.com/in/nouman-sajid-7199803a5"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-linkedin-light.svg" /><img src="./assets/cards/link-linkedin-dark.svg" height="30" alt="LinkedIn" /></picture></a>&nbsp;
+  <a href="https://nouman-sajid-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-portfolio-light.svg" /><img src="./assets/cards/link-portfolio-dark.svg" height="30" alt="Portfolio" /></picture></a>&nbsp;
+  <a href="mailto:noumansajid623@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-email-light.svg" /><img src="./assets/cards/link-email-dark.svg" height="30" alt="Email" /></picture></a>
+</p>
 
 ---
 
@@ -15,6 +20,8 @@ I build web applications, automation tools, and Python / TypeScript backends.
   <source media="(prefers-color-scheme: light)" srcset="./assets/cards/stats-light.svg" />
   <img src="./assets/cards/stats-dark.svg" width="100%" alt="GitHub activity counts and top languages by repository bytes" />
 </picture>
+
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/streak-dark.svg" />
@@ -52,6 +59,6 @@ No third-party stats proxies, fake commit graphs, or inflated charts.
 
 - [`update-profile.yml`](.github/workflows/update-profile.yml) runs daily at `00:00 UTC` against the GitHub GraphQL API.
 - It writes raw numbers and the 52-week calendar to [`data/stats.json`](data/stats.json).
-- [`scripts/generate-profile.mjs`](scripts/generate-profile.mjs) renders and validates the 4 dark/light SVGs above directly from that file.
+- [`scripts/generate-profile.mjs`](scripts/generate-profile.mjs) renders and validates the dark/light SVGs above directly from that file.
 
 </details>

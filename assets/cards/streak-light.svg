@@ -3,6 +3,7 @@
   <defs>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     </style>
   </defs>
 
@@ -21,12 +22,12 @@
   <text x="700" y="163.5" font-size="10" fill="#6e7781">More</text>
 
   <line x1="696" y1="54" x2="696" y2="162" stroke="#d0d7de"/>
-  <text x="712" y="72" font-size="20" font-weight="700" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">1,445</text>
+  <text x="712" y="72" font-size="20" font-weight="700" fill="#1a7f37" class="mono">1,445</text>
   <text x="712" y="86" font-size="10.5" fill="#57606a">total contributions</text>
 
-  <text x="712" y="114" font-size="15" font-weight="600" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">15d</text>
+  <text x="712" y="114" font-size="15" font-weight="600" fill="#1f2328" class="mono">15d</text>
   <text x="712" y="128" font-size="10.5" fill="#57606a">current · Dec 18 – Jan 1</text>
 
-  <text x="712" y="154" font-size="15" font-weight="600" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">22d</text>
+  <text x="712" y="154" font-size="15" font-weight="600" fill="#1f2328" class="mono">22d</text>
   <text x="712" y="168" font-size="10.5" fill="#57606a">longest · Jul 18 – Aug 8</text>
 </svg>

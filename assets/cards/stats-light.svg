@@ -6,6 +6,7 @@
     </clipPath>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     </style>
   </defs>
 
@@ -15,15 +16,15 @@
   <line x1="24" y1="48" x2="388" y2="48" stroke="#d0d7de"/>
   
   <text x="24" y="74" font-size="13" fill="#57606a">Commits (12 mo)</text>
-  <text x="388" y="74" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">1,411</text>
+  <text x="388" y="74" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" class="mono">1,411</text>
   <text x="24" y="98" font-size="13" fill="#57606a">Pull requests</text>
-  <text x="388" y="98" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">5</text>
+  <text x="388" y="98" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" class="mono">5</text>
   <text x="24" y="122" font-size="13" fill="#57606a">Issues opened</text>
-  <text x="388" y="122" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">11</text>
+  <text x="388" y="122" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" class="mono">11</text>
   <text x="24" y="146" font-size="13" fill="#57606a">Stars earned</text>
-  <text x="388" y="146" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">35</text>
+  <text x="388" y="146" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" class="mono">35</text>
   <text x="24" y="170" font-size="13" fill="#57606a">Public repositories</text>
-  <text x="388" y="170" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">16</text>
+  <text x="388" y="170" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" class="mono">16</text>
 
   <rect x="428.5" y="0.5" width="431" height="195" rx="6" fill="#ffffff" stroke="#d0d7de"/>
   <text x="452" y="34" font-size="14" font-weight="600" fill="#1f2328">Top Languages</text>
@@ -33,17 +34,17 @@
   
   <circle cx="457" cy="90" r="4.5" fill="#3178c6"/>
   <text x="470" y="94" font-size="13" fill="#1f2328">TypeScript</text>
-  <text x="836" y="94" font-size="12.5" fill="#57606a" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">29.8%</text>
+  <text x="836" y="94" font-size="12.5" fill="#57606a" text-anchor="end" class="mono">29.8%</text>
   <circle cx="457" cy="112" r="4.5" fill="#e34c26"/>
   <text x="470" y="116" font-size="13" fill="#1f2328">HTML</text>
-  <text x="836" y="116" font-size="12.5" fill="#57606a" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">24.2%</text>
+  <text x="836" y="116" font-size="12.5" fill="#57606a" text-anchor="end" class="mono">24.2%</text>
   <circle cx="457" cy="134" r="4.5" fill="#3572a5"/>
   <text x="470" y="138" font-size="13" fill="#1f2328">Python</text>
-  <text x="836" y="138" font-size="12.5" fill="#57606a" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">23.2%</text>
+  <text x="836" y="138" font-size="12.5" fill="#57606a" text-anchor="end" class="mono">23.2%</text>
   <circle cx="457" cy="156" r="4.5" fill="#3d6117"/>
   <text x="470" y="160" font-size="13" fill="#1f2328">TeX</text>
-  <text x="836" y="160" font-size="12.5" fill="#57606a" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">13.3%</text>
+  <text x="836" y="160" font-size="12.5" fill="#57606a" text-anchor="end" class="mono">13.3%</text>
   <circle cx="457" cy="178" r="4.5" fill="#f1e05a"/>
   <text x="470" y="182" font-size="13" fill="#1f2328">JavaScript</text>
-  <text x="836" y="182" font-size="12.5" fill="#57606a" text-anchor="end" font-family="ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace">9.4%</text>
+  <text x="836" y="182" font-size="12.5" fill="#57606a" text-anchor="end" class="mono">9.4%</text>
 </svg>
